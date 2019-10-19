@@ -39,7 +39,7 @@
 |  `7` | 5A Output     | Transponder          | Purple | AWG16 | `TRAN-2`    |
 |  `8` | 5A Output     | Indicator Left       | Yellow | AWG20 | `DASH-X`    |
 |  `9` | 5A Output     | Inducator Right      | Green  | AWG20 | `DASH-X`    |
-| `12` | Input         | Inducator Right      | Yellow | AWG20 | `INST-X`    |
+| `12` | Input         | Inducator Left       | Yellow | AWG20 | `INST-X`    |
 | `13` | Input         | Inducator Right      | Green  | AWG20 | `INST-X`    |
 | `14` | Input         | Start                | Orange | AWG20 | `INST-X`    |
 | `15` | Input         | Fan                  | Blue   | AWG20 | `INST-X`    |
