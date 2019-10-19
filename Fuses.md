@@ -1,3 +1,4 @@
 | Fuse | Amperage | Usage.      |
 | ---  | ---:     | ---         |
-| `1`  | 10 A     | Light,      |
+| `F1` | 10 A     | Light,      |
+| `F2` | 5 A      | ECU,        |
