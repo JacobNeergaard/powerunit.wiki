@@ -46,7 +46,7 @@
 | `16` | Input         | Rain                 | Purple | AWG20 | `INST-X`    |
 | `17` | Input         | Fuel                 | Grey   | AWG20 | `INST-X`    |
 | `18` | Input         | Light                | Brown  | AWG20 | `INST-X`    |
-| `18` | Input         | Ignition             | White  | AWG20 | `INST-X`    |
+| `19` | Input         | Ignition             | White  | AWG20 | `INST-X`    |
 
 
 ## `REAR` harness
