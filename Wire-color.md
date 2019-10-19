@@ -8,5 +8,5 @@
 | Orange | Start                        |
 | Purple | Transponder / Rain           |
 | Blue   | Fan                          |
-| Grey   | Fuel                         |
+| Grey   | Fuel / Injection             |
 | White  | Ignition / Radio             |
