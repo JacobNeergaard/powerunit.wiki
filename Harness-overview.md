@@ -58,6 +58,6 @@
 |  `2` | 2A Output     | Indicator Left       | Yellow | AWG20 | `RLIGHT-3`  |
 |  `3` | 2A Output     | Inducator Right      | Green  | AWG20 | `RLIGHT-4`  |
 |  `4` | 2A Output     | Rain                 | Purple | AWG20 | `RLIGHT-5`  |
-|  `6` | 5A Output     | Brake                | Purple | AWG20 | `RLIGHT-6`  |
-|  `7` | 5A Output     | Brake                | Purple | AWG20 | `RLIGHT-7`  |
+|  `6` | 5A Output     | Brake(A)             | Purple | AWG20 | `RLIGHT-6`  |
+|  `7` | 5A Output     | Brake(B)             | Purple | AWG20 | `RLIGHT-7`  |
 |  `8` | 5A Output     | Fuel                 | Purple | AWG16 | `RFUEL-2`   |
