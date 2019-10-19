@@ -5,4 +5,6 @@
 | `F3` | 10 A     | **Yes**  | Ignition                   |
 | `F4` | 10 A     | **Yes**  | Fuel                       |
 | `F5` | 30 A     |          | FAN                        |
-| `F5` | 10 A     |          | Light, Indicators, Rain    |
+| `F6` | 5 A      |          | Light, Indicators, Brake_B |
+| `F7` | 5 A      |          | Rain, Brake_A, Transponder |
+| `F8` | 10 A     |          | AUX                        |
