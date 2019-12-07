@@ -31,9 +31,9 @@
 | `11` | GND           | Chassis              | Black  | AWG16 |             |
 | `10` | CAN_H         | _Not connected_      |        |       |             |
 | `20` | CAN_L         | _Not connected_      |        |       |             |
-|  `2` | 22A Output    | Radio supply         | White  | AWG16 | `RADIO-2`   |
+|  `2` | 22A Output    | Dashboard Power      | Red    | AWG16 | `DASH-X`    |
 |  `3` | 22A Output    | Dashboard Light      | Brown  | AWG20 | `DASH-X`    |
-|  `4` | 22A Output    | Dashboard Power      | Red    | AWG16 | `DASH-X`    |
+|  `4` | 22A Output    | Radio supply         | White  | AWG16 | `RADIO-2`   |
 |  `5` | 22A Output    | AUX Output           | Red    | AWG16 | `AUX-2`     |
 |  `6` | Input         | AUX Input            | Red    | AWG16 | `INST-X`    |
 |  `7` | 5A Output     | Transponder          | Purple | AWG16 | `TRAN-2`    |
