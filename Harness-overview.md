@@ -8,16 +8,16 @@
 | `20` | CAN_L         | _Not connected_      |        |       |             |
 |  `2` | 22A Output    | Radiator FAN         | Blue   | AWG16 | `FAN-2`     |
 |  `3` | 22A Output    | Fuel Pump            | Grey   | AWG16 | `FFUEL-2`   |
-|  `4` | 22A Output    | Fuel Injection       | Grey   | AWG16 | `ENGINE-X`  |
-|  `5` | 22A Output    | Ignition             | White  | AWG16 | `ENGINE-X`  |
-|  `6` | 5A Output     | ECU supply           | Red    | AWG16 | `ENGINE-X`  |
-|  `7` | 5A Output     | Start                | Orange | AWG20 | `ENGINE-X`  |
-|  `8` | 5A Output     | Start                | Orange | AWG20 | `STARTER-2` |
-|  `9` | 5A Output     | Starter relay supply | Red    | AWG20 | `STARTER-1` |
+|  `4` | 22A Output    | Fuel Injection       | Grey   | AWG16 | `ENGINE-1`  |
+|  `5` | 22A Output    | Ignition             | White  | AWG16 | `ENGINE-2`  |
+|  `6` | 5A Output     | ECU supply           | Red    | AWG16 | `ENGINE-3`  |
+|  `7` | 5A Output     | Start                | Orange | AWG20 | `ENGINE-5`  |
+|  `8` | 5A Output     | Start                | Orange | AWG20 | `STARTER-1` |
+|  `9` | 5A Output     | Starter relay supply | Red    | AWG20 | `STARTER-2` |
 | `12` |               | _Not connected_      |        |       |             |
 | `13` | Input         | Brake                | Red    | AWG20 | `BRAKE-2`   |
-| `14` | Input         | ECU Main             | Grey   | AWG20 | `ENGINE-X`  |
-| `15` | Input         | FAN Ctrl             | Blue   | AWG20 | `ENGINE-X`  |
+| `14` | Input         | ECU Main             | Grey   | AWG20 | `ENGINE-6`  |
+| `15` | Input         | FAN Ctrl             | Blue   | AWG20 | `ENGINE-7`  |
 | `16` | 2A Output     | Indicator Left       | Yellow | AWG20 | `FLIGHT-2`  |
 | `17` | 2A Output     | Inducator Right      | Yellow | AWG20 | `FLIGHT-3`  |
 | `18` | 2A Output     | Lights               | Green  | AWG20 | `FLIGHT-4`  |
@@ -31,22 +31,22 @@
 | `11` | GND           | Chassis              | Black  | AWG16 |             |
 | `10` | CAN_H         | _Not connected_      |        |       |             |
 | `20` | CAN_L         | _Not connected_      |        |       |             |
-|  `2` | 22A Output    | Dashboard Power      | Red    | AWG16 | `DASH-X`    |
-|  `3` | 22A Output    | Dashboard Light      | Brown  | AWG20 | `DASH-X`    |
+|  `2` | 22A Output    | Dashboard Power      | Red    | AWG16 | `DASH-1`    |
+|  `3` | 22A Output    | Dashboard Light      | Brown  | AWG20 | `DASH-2`    |
 |  `4` | 22A Output    | Radio supply         | White  | AWG16 | `RADIO-2`   |
 |  `5` | 22A Output    | AUX Output           | Red    | AWG16 | `AUX-2`     |
-|  `6` | Input         | AUX Input            | Red    | AWG16 | `INST-X`    |
+|  `6` | Input         | AUX Input            | Red    | AWG16 | `INST-2`    |
 |  `7` | 5A Output     | Transponder          | Purple | AWG16 | `TRAN-2`    |
-|  `8` | 5A Output     | Indicator Left       | Yellow | AWG20 | `DASH-X`    |
-|  `9` | 5A Output     | Inducator Right      | Green  | AWG20 | `DASH-X`    |
-| `12` | Input         | Inducator Left       | Yellow | AWG20 | `INST-X`    |
-| `13` | Input         | Inducator Right      | Green  | AWG20 | `INST-X`    |
-| `14` | Input         | Start                | Orange | AWG20 | `INST-X`    |
-| `15` | Input         | Fan                  | Blue   | AWG20 | `INST-X`    |
-| `16` | Input         | Rain                 | Purple | AWG20 | `INST-X`    |
-| `17` | Input         | Fuel                 | Grey   | AWG20 | `INST-X`    |
-| `18` | Input         | Light                | Brown  | AWG20 | `INST-X`    |
-| `19` | Input         | Ignition             | White  | AWG20 | `INST-X`    |
+|  `8` | 5A Output     | Indicator Left       | Yellow | AWG20 | `DASH-3`    |
+|  `9` | 5A Output     | Inducator Right      | Green  | AWG20 | `DASH-4`    |
+| `12` | Input         | Inducator Left       | Yellow | AWG20 | `INST-3`    |
+| `13` | Input         | Inducator Right      | Green  | AWG20 | `INST-4`    |
+| `14` | Input         | Start                | Orange | AWG20 | `INST-5`    |
+| `15` | Input         | Fan                  | Blue   | AWG20 | `INST-6`    |
+| `16` | Input         | Rain                 | Purple | AWG20 | `INST-7`    |
+| `17` | Input         | Fuel                 | Grey   | AWG20 | `INST-8`    |
+| `18` | Input         | Light                | Brown  | AWG20 | `INST-9`    |
+| `19` | Input         | Ignition             | White  | AWG20 | `INST-10    |
 
 
 ## `REAR` harness
@@ -58,6 +58,6 @@
 |  `2` | 2A Output     | Indicator Left       | Yellow | AWG20 | `RLIGHT-3`  |
 |  `3` | 2A Output     | Inducator Right      | Green  | AWG20 | `RLIGHT-4`  |
 |  `4` | 2A Output     | Rain                 | Purple | AWG20 | `RLIGHT-5`  |
-|  `6` | 5A Output     | Brake(A)             | Purple | AWG20 | `RLIGHT-6`  |
-|  `7` | 5A Output     | Brake(B)             | Purple | AWG20 | `RLIGHT-7`  |
+|  `6` | 5A Output     | Brake(A)             | Red    | AWG20 | `RLIGHT-6`  |
+|  `7` | 5A Output     | Brake(B)             | Red    | AWG20 | `RLIGHT-7`  |
 |  `8` | 5A Output     | Fuel                 | Purple | AWG16 | `RFUEL-2`   |
