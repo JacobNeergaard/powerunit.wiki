@@ -6,7 +6,7 @@
 | `F4`  | 10 A     | **Yes**  | Fuel                        |
 | `F5`  | 30 A     |          | FAN                         |
 | `F6`  | 5 A      |          | Light, Indicators, Brake(A) |
-| `F7`  | 5 A      |          | Rain, Brake(B), Transponder |
+| `F7`  | 5 A      |          | Rain, Brake(B)              |
 | `F8`  | 10 A     |          | AUX, Radio                  |
-| `F9`  | 10 A     |          | Dash                        |
+| `F9`  | 10 A     |          | Dash, Transponder           |
 | `F10` | 2.5 A    |          | Starter Relay               |
