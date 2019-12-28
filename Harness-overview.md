@@ -55,7 +55,7 @@
 |  `1` | GND           | Chassis              | Black  | AWG16 |              |
 |  `2` | 5A Output     | Rain                 | Purple | AWG20 | `RLIGHT-2`   |
 |  `3` | 5A Output     | Brake(B)             | Red    | AWG20 | `RLIGHT-3`   |
-|  `4` | 10A Output    | Fuel                 | Purple | AWG16 | `RFUEL-2`    |
+|  `4` | 10A Output    | Fuel                 | Grey   | AWG16 | `RFUEL-2`    |
 |  `5` | 5A Output     | Light                | Brown  | AWG20 | `RLIGHT-4`   |
 |  `6` | 5A Output     | Indicator Left       | Yellow | AWG20 | `RLIGHT-5`   |
 |  `7` | 5A Output     | Inducator Right      | Green  | AWG20 | `RLIGHT-6`   |
