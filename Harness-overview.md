@@ -7,7 +7,7 @@
 |  `3` | 10A Output    | Fuel Injection       | Grey   | AWG16 | `ENGINE-1`   |
 |  `4` | 10A Output    | Fuel Pump            | Grey   | AWG16 | `FFUEL-2`    |
 |  `5` | 10A Output    | Ignition             | White  | AWG16 | `ENGINE-2`   |
-|  `6` | 2A Output     | Lights               | Green  | AWG20 | `FLIGHT-2`   |
+|  `6` | 5A Output     | Lights               | Green  | AWG20 | `FLIGHT-2`   |
 |  `7` | 10A Output    | ECU supply           | Red    | AWG16 | `ENGINE-3`   |
 |  `8` | 10A Output    | Power Commander      | Red    | AWG16 | `ENGINE-4`   |
 |  `9` | 5A Output     | Starter relay supply | Red    | AWG20 | `STARTER-2`  |
@@ -53,10 +53,10 @@
 | PIN  | Type          | Function             | Color  | Gauge | Connector    |
 | ---: | ---           | ---                  | ---    | ---   | ---          |
 |  `1` | GND           | Chassis              | Black  | AWG16 |              |
-|  `2` | 2A Output     | Rain                 | Purple | AWG20 | `RLIGHT-2`   |
+|  `2` | 5A Output     | Rain                 | Purple | AWG20 | `RLIGHT-2`   |
 |  `3` | 5A Output     | Brake(B)             | Red    | AWG20 | `RLIGHT-3`   |
-|  `4` | 5A Output     | Fuel                 | Purple | AWG16 | `RFUEL-2`    |
-|  `5` | 2A Output     | Light                | Brown  | AWG20 | `RLIGHT-4`   |
-|  `6` | 2A Output     | Indicator Left       | Yellow | AWG20 | `RLIGHT-5`   |
-|  `7` | 2A Output     | Inducator Right      | Green  | AWG20 | `RLIGHT-6`   |
+|  `4` | 10A Output    | Fuel                 | Purple | AWG16 | `RFUEL-2`    |
+|  `5` | 5A Output     | Light                | Brown  | AWG20 | `RLIGHT-4`   |
+|  `6` | 5A Output     | Indicator Left       | Yellow | AWG20 | `RLIGHT-5`   |
+|  `7` | 5A Output     | Inducator Right      | Green  | AWG20 | `RLIGHT-6`   |
 |  `8` | 5A Output     | Brake(A)             | Red    | AWG20 | `RLIGHT-7`   |
