@@ -44,7 +44,7 @@
 | `15` | Input         | Fuel                 | Grey   | AWG20 | `INST-6`     |
 | `16` | Input         | Light                | Brown  | AWG20 | `INST-7`     |
 | `17` | Input         | Fan                  | Blue   | AWG20 | `INST-8`     |
-| `18` | Input         | Ignition             | White  | AWG20 | `INST-9      |
+| `18` | Input         | Ignition             | White  | AWG20 | `INST-9`     |
 | `19` | Input         | Start                | Orange | AWG20 | `INST-10`    |
 | `20` | CAN_L         | CAN                  |        |       |              |
 
