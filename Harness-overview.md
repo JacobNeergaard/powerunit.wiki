@@ -4,8 +4,8 @@
 | ---: | ---           | ---                  | ---    | ---   | ---          |
 |  `1` | GND           | Chassis              | Black  | AWG16 |              |
 |  `2` | 30A Output    | Radiator FAN         | Blue   | AWG16 | `FAN-2`      |
-|  `3` | 10A Output    | Fuel Injection       | Grey   | AWG16 | `ENGINE-1`   |
-|  `4` | 10A Output    | Fuel Pump            | Grey   | AWG16 | `FFUEL-2`    |
+|  `3` | 10A Output    | Fuel Pump            | Grey   | AWG16 | `FFUEL-2`    |
+|  `4` | 10A Output    | Fuel Injection       | Grey   | AWG16 | `ENGINE-1`   |
 |  `5` | 10A Output    | Ignition             | White  | AWG16 | `ENGINE-2`   |
 |  `6` | 5A Output     | Lights               | Green  | AWG20 | `FLIGHT-2`   |
 |  `7` | 10A Output    | ECU supply           | Red    | AWG16 | `ENGINE-3`   |
