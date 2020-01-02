@@ -34,8 +34,8 @@
 |  `5` | Input         | AUX Input            | Red    | AWG16 | `INST-2`     |
 |  `6` | 10A Output    | Dashboard Power      | Red    | AWG16 | `DASH-1`     |
 |  `7` | 10A Output    | Transponder          | Purple | AWG20 | `TRAN-2`     |
-|  `8` | 10A Output    | Radio supply         | White  | AWG16 | `_RADIO-2_`    |
-|  `9` | 10A Output    | AUX Output           | Red    | AWG16 | `_AUX-2_`      |
+|  `8` | 10A Output    | Radio supply         | White  | AWG16 | _`RADIO-2`_    |
+|  `9` | 10A Output    | AUX Output           | Red    | AWG16 | _`AUX-2`_      |
 | `10` | CAN_H         | CAN                  |        |       |              |
 | `11` |               | _Not connected_      |        |       |              |
 | `12` | Input         | Inducator Left       | Yellow | AWG20 | `INST-3`     |
