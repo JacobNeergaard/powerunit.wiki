@@ -31,7 +31,7 @@
 |  `2` | 5A Output     | Indicator Left       | Yellow | AWG20 | `DASH-3`     |
 |  `3` | 5A Output     | Inducator Right      | Green  | AWG20 | `DASH-4`     |
 |  `4` | 5A Output     | Dashboard Light      | Brown  | AWG20 | `DASH-2`     |
-|  `5` | Input         | AUX Input            | Red    | AWG16 | `INST-2`     |
+|  `5` | Input         | AUX Input            | Red    | AWG20 | `INST-2`     |
 |  `6` | 10A Output    | Dashboard Power      | Red    | AWG16 | `DASH-1`     |
 |  `7` | 10A Output    | Transponder          | Purple | AWG20 | `TRAN-2`     |
 |  `8` | 10A Output    | Radio supply         | White  | AWG16 | _`RADIO-2`_    |
