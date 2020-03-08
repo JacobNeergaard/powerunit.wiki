@@ -7,7 +7,7 @@
 |  `3` | 10A Output    | Fuel Pump            | Grey   | AWG16 | `FFUEL-2`    |
 |  `4` | 10A Output    | Fuel Injection       | Grey   | AWG16 | `ENGINE-1`   |
 |  `5` | 10A Output    | Ignition             | White  | AWG16 | `ENGINE-2`   |
-|  `6` | 5A Output     | Lights               | Green  | AWG20 | `FLIGHT-2`   |
+|  `6` | 5A Output     | Lights               | Brown  | AWG20 | `FLIGHT-2`   |
 |  `7` | 10A Output    | ECU supply           | Red    | AWG16 | `ENGINE-3`   |
 |  `8` | 10A Output    | Power Commander      | Red    | AWG16 | `ENGINE-4`   |
 |  `9` | 5A Output     | Starter relay supply | Red    | AWG20 | `STARTER-2`  |
@@ -18,7 +18,7 @@
 | `14` | Input         | FAN Ctrl             | Blue   | AWG20 | `ENGINE-5`   |
 | `15` | Input         | ECU Main             | Grey   | AWG20 | `ENGINE-6`   |
 | `16` | 5A Output     | Indicator Left       | Yellow | AWG20 | `FLIGHT-3`   |
-| `17` | 5A Output     | Inducator Right      | Yellow | AWG20 | `FLIGHT-4`   |
+| `17` | 5A Output     | Inducator Right      | Green  | AWG20 | `FLIGHT-4`   |
 | `18` | GND           | Start                | Orange | AWG20 | `ENGINE-7`   |
 | `19` | GND           | Start                | Orange | AWG20 | `STARTER-1`  |
 | `20` | CAN_L         | CAN                  |        |       |              |
